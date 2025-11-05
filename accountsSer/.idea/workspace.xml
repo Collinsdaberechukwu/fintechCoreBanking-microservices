@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b745b33c-da1e-4303-8220-8a10c369c48b" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="AnnotationType" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Collinsdaberechukwu"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Collinsdaberechukwu/accountsSer.git",
+    "accountId": "0b54a496-72f6-4c9e-b8be-65c051ed3aa9"
+  }
+}]]></component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="DEPENDENCY_CHECKER_PROBLEMS_TAB" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="2zoTjr7qg0SntmAlkfEZZZ8rylO" />
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="autoscrollToSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="openDirectoriesWithSingleClick" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "OverrideImplement.generate.javadoc": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "Spring Boot.AccountsSerApplication.executor": "Run",
+    "Spring Boot.CardMicroserviceApplication.executor": "Run",
+    "Spring Boot.CardMircoserviceApplication.executor": "Run",
+    "Spring Boot.LoanMicroserviceApplication.executor": "Run",
+    "Spring Boot.RegistryServiceApplication.executor": "Run",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "reference.settings.project.maven.repository.indices",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql",
+      "mysql"
+    ]
+  }
+}]]></component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="com.collins.Card.Mircoservice" />
+    </key>
+    <key name="ExtractSuperBase.RECENT_KEYS">
+      <recent name="com.collinsd.accountsSer.exception" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.collinsd.accountsSer.dto" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.AccountsSerApplication">
+    <configuration name="AccountsSerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="accountsSer" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.collinsd.accountsSer.AccountsSerApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.collinsd.accountsSer.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CardMicroserviceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="Card-Mircoservice" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.collins.Card.Mircoservice.CardMicroserviceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LoanMicroserviceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="Loan-Microservice" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.collins.Loan.Microservice.LoanMicroserviceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RegistryServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="registry-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.collins.registry_service.RegistryServiceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.AccountsSerApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-a94e463ab2e7-intellij.indexing.shared.core-IU-243.26574.91" />
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-IU-243.26574.91" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b745b33c-da1e-4303-8220-8a10c369c48b" name="Changes" comment="" />
+      <created>1752396563892</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1752396563892</updated>
+      <workItem from="1752396565301" duration="1655000" />
+      <workItem from="1752486997469" duration="249000" />
+      <workItem from="1752487326339" duration="480000" />
+      <workItem from="1752488157768" duration="969000" />
+      <workItem from="1752490978880" duration="60000" />
+      <workItem from="1752491104439" duration="7266000" />
+      <workItem from="1752909631725" duration="950000" />
+      <workItem from="1753270097927" duration="460000" />
+      <workItem from="1753281315122" duration="351000" />
+      <workItem from="1753343661123" duration="845000" />
+      <workItem from="1753363609223" duration="426000" />
+      <workItem from="1753536490574" duration="1360000" />
+      <workItem from="1753736202173" duration="273000" />
+      <workItem from="1753800552777" duration="531000" />
+      <workItem from="1753981785280" duration="43000" />
+      <workItem from="1755681065879" duration="6739000" />
+      <workItem from="1755693340189" duration="4248000" />
+      <workItem from="1755700618849" duration="366000" />
+      <workItem from="1755701045796" duration="2276000" />
+      <workItem from="1755762749119" duration="3480000" />
+      <workItem from="1755767231565" duration="481000" />
+      <workItem from="1755801170488" duration="2751000" />
+      <workItem from="1756043224253" duration="1028000" />
+      <workItem from="1756115026432" duration="4702000" />
+      <workItem from="1756120415192" duration="4234000" />
+      <workItem from="1756130062065" duration="2637000" />
+      <workItem from="1756139912435" duration="199000" />
+      <workItem from="1756187754661" duration="2562000" />
+      <workItem from="1756241294804" duration="4363000" />
+      <workItem from="1756281685235" duration="3179000" />
+      <workItem from="1756289206380" duration="5460000" />
+      <workItem from="1756402357768" duration="16818000" />
+      <workItem from="1756473452855" duration="9624000" />
+      <workItem from="1756581484888" duration="272000" />
+      <workItem from="1756581938248" duration="450000" />
+      <workItem from="1756587719774" duration="15787000" />
+      <workItem from="1756734897652" duration="10543000" />
+      <workItem from="1756821027995" duration="556000" />
+      <workItem from="1756853729297" duration="1869000" />
+      <workItem from="1756972383213" duration="2496000" />
+      <workItem from="1757147753439" duration="899000" />
+      <workItem from="1757259216626" duration="1428000" />
+      <workItem from="1757360999497" duration="400000" />
+      <workItem from="1757447164328" duration="313000" />
+      <workItem from="1757521753577" duration="2171000" />
+      <workItem from="1757606125014" duration="1314000" />
+      <workItem from="1757629970866" duration="611000" />
+      <workItem from="1757939317373" duration="4359000" />
+      <workItem from="1758037948699" duration="16202000" />
+      <workItem from="1758116087927" duration="437000" />
+      <workItem from="1758198556912" duration="632000" />
+      <workItem from="1758234586814" duration="124000" />
+      <workItem from="1758302298719" duration="2691000" />
+      <workItem from="1758381504085" duration="338000" />
+      <workItem from="1758437434666" duration="507000" />
+      <workItem from="1758494114245" duration="586000" />
+      <workItem from="1758544056969" duration="462000" />
+      <workItem from="1758571270650" duration="3208000" />
+      <workItem from="1758697307914" duration="430000" />
+      <workItem from="1758709135884" duration="4814000" />
+      <workItem from="1758752225366" duration="370000" />
+      <workItem from="1758792070665" duration="337000" />
+      <workItem from="1759003605141" duration="2609000" />
+      <workItem from="1759042802105" duration="990000" />
+      <workItem from="1759067028521" duration="452000" />
+      <workItem from="1759133769264" duration="460000" />
+      <workItem from="1759152123477" duration="675000" />
+      <workItem from="1759218946877" duration="9118000" />
+      <workItem from="1759307094574" duration="3884000" />
+      <workItem from="1759327542395" duration="10524000" />
+      <workItem from="1759388652644" duration="1305000" />
+      <workItem from="1759608681497" duration="528000" />
+      <workItem from="1759640071785" duration="303000" />
+      <workItem from="1759757045418" duration="110000" />
+      <workItem from="1759823669753" duration="464000" />
+      <workItem from="1759830355929" duration="1302000" />
+      <workItem from="1759915670097" duration="361000" />
+      <workItem from="1760025963709" duration="5551000" />
+      <workItem from="1760080800550" duration="1178000" />
+      <workItem from="1760115193670" duration="387000" />
+      <workItem from="1760170328943" duration="1489000" />
+      <workItem from="1760179699821" duration="2287000" />
+      <workItem from="1760434998143" duration="369000" />
+      <workItem from="1760507630091" duration="108000" />
+      <workItem from="1760611707390" duration="4887000" />
+      <workItem from="1760695302461" duration="474000" />
+      <workItem from="1760739095163" duration="457000" />
+      <workItem from="1760780496134" duration="584000" />
+      <workItem from="1760868739854" duration="338000" />
+      <workItem from="1760879729383" duration="412000" />
+      <workItem from="1761643808427" duration="2306000" />
+      <workItem from="1761728619549" duration="289000" />
+      <workItem from="1761816076818" duration="324000" />
+      <workItem from="1761908910152" duration="415000" />
+      <workItem from="1761925763113" duration="353000" />
+      <workItem from="1762100443529" duration="2658000" />
+      <workItem from="1762158257108" duration="3427000" />
+      <workItem from="1762328201357" duration="3171000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
