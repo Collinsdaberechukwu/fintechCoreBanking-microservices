@@ -1,0 +1,69 @@
+spring:
+  application:
+    name: accountsSer
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/accountServiceDb
+    username: root
+    password: "@Collins20"
+    driver-class-name: com.mysql.jdbc.Driver
+
+  jpa:
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 9080
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:7890/eureka/
+    register-with-eureka: true
+    fetch-registry: true
+
+
+
+#spring.application.name=accountsSer
+#
+#server.port=8081
+#
+#eureka.client.service-url.defaultZone=http://localhost:7890/eureka/
+#eureka.client.register-with-eureka=true
+#eureka.client.fetch-registry=true
+#
+#spring:
+#  application:
+#    name: accountsSer
+#  datasource:
+#    driver-class-name:
+#    username: sa
+#    password: ''
+#    url: jdbc:h2:mem:testdb
+#    hikari:
+#      driver-class-name: org.h2.Driver
+#
+#  h2:
+#    console:
+#      enabled: true
+#
+#  jpa:
+#    database-platform: org.hibernate.dialect.H2Dialect
+#    hibernate:
+#      ddl-auto: update
+#    show-sql: true
+#
+#server:
+#  port: 8085
+#  address:
+#
+#eureka:
+#  client:
+#    service-url:
+#      defaultZone: http://localhost:7890/eureka/
+#    register-with-eureka: true
+#    fetch-registry: true
+
+
