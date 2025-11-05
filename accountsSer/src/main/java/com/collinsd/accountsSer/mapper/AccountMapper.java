@@ -3,7 +3,7 @@ package com.collinsd.accountsSer.mapper;
 import com.collinsd.accountsSer.dto.AccountDto;
 import com.collinsd.accountsSer.entity.Accounts;
 
-public class AccountMapper {
+public class  AccountMapper {
 
     public static AccountDto mapToAccountDto (Accounts accounts,AccountDto accountDto) {
         accountDto.setAccountNumber(accounts.getAccountNumber());

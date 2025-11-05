@@ -6,7 +6,7 @@ public class AccountConstant {
         //restrict instantiation
     }
 
-    public static final String SAVING = "saving";
+    public static final String SAVING =  "saving";
     public static final String ADDRESS = "Good news estate, lagos Nigeria";
     public static final String STATUS_201 = "201";
     public static final String MESSAGE_201 = "Account created successfully";

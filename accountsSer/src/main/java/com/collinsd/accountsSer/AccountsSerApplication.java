@@ -10,7 +10,7 @@ import org.springframework.data.jpa.repository.config.EnableJpaAuditing;
 @SpringBootApplication
 @EnableJpaAuditing(auditorAwareRef = "auditAwareImpl" )
 @OpenAPIDefinition(
-		info = @Info(
+		 info = @Info(
 				title = "Accounts microservice REST API Documentation",
 				description = "209Bank microservice REST API Documentation",
 				version = " v1",

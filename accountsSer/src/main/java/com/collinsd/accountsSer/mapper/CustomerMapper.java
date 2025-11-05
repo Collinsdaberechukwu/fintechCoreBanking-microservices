@@ -3,7 +3,7 @@ package com.collinsd.accountsSer.mapper;
 import com.collinsd.accountsSer.dto.CustomerDto;
 import com.collinsd.accountsSer.entity.Customer;
 
-public class CustomerMapper {
+public class  CustomerMapper {
 
     public static CustomerDto mapToCustomerDto(Customer customer, CustomerDto customerDto) {
         customerDto.setName(customer.getName());

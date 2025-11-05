@@ -25,7 +25,7 @@ public class GlobalExceptionHandler extends ResponseEntityExceptionHandler {
 
 
     @Override
-    protected ResponseEntity<Object> handleMethodArgumentNotValid(
+    protected  ResponseEntity<Object> handleMethodArgumentNotValid(
                                                                     MethodArgumentNotValidException ex,
                                                                     HttpHeaders headers,
                                                                     HttpStatusCode status,

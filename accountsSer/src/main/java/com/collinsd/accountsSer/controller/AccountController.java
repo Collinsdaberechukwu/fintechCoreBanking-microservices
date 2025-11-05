@@ -21,7 +21,7 @@ import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
 
 @Tag(
-        name = "CRUD REST API FOR Accounts in 209Banks",
+        name =  "CRUD REST API FOR Accounts in 209Banks",
         description = "CRUD REST API in 209Bank to create, fetch, update and delete account details"
 )
 @RestController

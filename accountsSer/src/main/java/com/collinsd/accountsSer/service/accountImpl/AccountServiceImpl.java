@@ -22,7 +22,7 @@ import java.util.Random;
 
 @Service
 @RequiredArgsConstructor
-public class AccountServiceImpl implements IAccountService {
+public class AccountServiceImpl implements  IAccountService {
     private final AccountRepository accountRepository;
     private final CustomerRepository customerRepository;
 

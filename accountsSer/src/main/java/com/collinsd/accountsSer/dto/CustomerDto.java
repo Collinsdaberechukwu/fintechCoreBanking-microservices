@@ -11,7 +11,7 @@ import lombok.Data;
 
 @Data
 @Schema(
-        name = "Customer",
+         name = "Customer",
         description = "Schema to hold customer and account information"
 )
 public class CustomerDto {

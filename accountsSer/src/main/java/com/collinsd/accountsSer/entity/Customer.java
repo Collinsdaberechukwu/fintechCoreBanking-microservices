@@ -11,7 +11,7 @@ import java.util.List;
 @ToString
 @AllArgsConstructor
 @NoArgsConstructor
-public class Customer extends BaseEntity {
+public class Customer extends  BaseEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)

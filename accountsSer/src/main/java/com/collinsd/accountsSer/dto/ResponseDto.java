@@ -13,7 +13,7 @@ import lombok.Data;
 public class ResponseDto {
 
     @Schema(
-            description = "Status code response"
+             description = "Status code response"
     )
     private String statusCode;
 

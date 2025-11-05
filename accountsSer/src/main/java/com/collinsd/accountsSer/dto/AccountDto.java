@@ -8,7 +8,7 @@ import lombok.Data;
 
 @Data
 @Schema(
-        name = "Account",
+         name = "Account",
         description = "Schema that holds account information"
 )
 public class AccountDto {
